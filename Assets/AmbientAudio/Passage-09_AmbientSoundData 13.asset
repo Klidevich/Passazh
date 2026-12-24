@@ -1,0 +1,269 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afed78276e13ac843ae81a8fa88f8abf, type: 3}
+  m_Name: Passage-09_AmbientSoundData 13
+  m_EditorClassIdentifier: 
+  _windSoundStorage:
+    _seasonPrecipitations:
+      _keys:
+      - Summer
+      - Autumn
+      - Winter
+      - Spring
+      - AutumnLate
+      - SpringEarly
+      - Storm
+      _values:
+      - _keys:
+        - Light
+        - Moderate
+        - Strong
+        - VeryStrong
+        - Hurricane
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+      - _keys:
+        - Light
+        - Moderate
+        - Strong
+        - VeryStrong
+        - Hurricane
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+      - _keys:
+        - Light
+        - Moderate
+        - Strong
+        - VeryStrong
+        - Hurricane
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+      - _keys:
+        - Light
+        - Moderate
+        - Strong
+        - VeryStrong
+        - Hurricane
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+      - _keys:
+        - Light
+        - Moderate
+        - Strong
+        - VeryStrong
+        - Hurricane
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+      - _keys:
+        - Light
+        - Moderate
+        - Strong
+        - VeryStrong
+        - Hurricane
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+      - _keys:
+        - Light
+        - Moderate
+        - Strong
+        - VeryStrong
+        - Hurricane
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 9cba2044d3ae5d548b43a0687504d95a, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 1d0210dc8b27bfd41a182f432b526086, type: 3}
+  _dayTimeAmbientSeasonClips:
+    _keys:
+    - Summer
+    - Autumn
+    - Winter
+    - Spring
+    - AutumnLate
+    - SpringEarly
+    - Storm
+    _values:
+    - DayAmbientClip: {fileID: 8300000, guid: 7c3b968587be6dc4a92f88c6f3d7c97f, type: 3}
+      NightAmbientClip: {fileID: 8300000, guid: d26711208ce993c428b87a4726e35a8e, type: 3}
+    - DayAmbientClip: {fileID: 8300000, guid: 7c3b968587be6dc4a92f88c6f3d7c97f, type: 3}
+      NightAmbientClip: {fileID: 8300000, guid: d26711208ce993c428b87a4726e35a8e, type: 3}
+    - DayAmbientClip: {fileID: 8300000, guid: 7c3b968587be6dc4a92f88c6f3d7c97f, type: 3}
+      NightAmbientClip: {fileID: 8300000, guid: d26711208ce993c428b87a4726e35a8e, type: 3}
+    - DayAmbientClip: {fileID: 8300000, guid: 7c3b968587be6dc4a92f88c6f3d7c97f, type: 3}
+      NightAmbientClip: {fileID: 8300000, guid: d26711208ce993c428b87a4726e35a8e, type: 3}
+    - DayAmbientClip: {fileID: 8300000, guid: 7c3b968587be6dc4a92f88c6f3d7c97f, type: 3}
+      NightAmbientClip: {fileID: 8300000, guid: d26711208ce993c428b87a4726e35a8e, type: 3}
+    - DayAmbientClip: {fileID: 8300000, guid: 7c3b968587be6dc4a92f88c6f3d7c97f, type: 3}
+      NightAmbientClip: {fileID: 8300000, guid: d26711208ce993c428b87a4726e35a8e, type: 3}
+    - DayAmbientClip: {fileID: 8300000, guid: 7c3b968587be6dc4a92f88c6f3d7c97f, type: 3}
+      NightAmbientClip: {fileID: 8300000, guid: d26711208ce993c428b87a4726e35a8e, type: 3}
+  _precipitationSoundStorageSo: {fileID: 6379991911215628537}
+--- !u!114 &6379991911215628537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5cb564b43b6bcd4482399e05d30a7f4, type: 3}
+  m_Name: Precipitation
+  m_EditorClassIdentifier: 
+  _storage:
+    _seasonPrecipitations:
+      _keys:
+      - Summer
+      - Autumn
+      - Winter
+      - Spring
+      - AutumnLate
+      - SpringEarly
+      - Storm
+      _values:
+      - _keys:
+        - Low
+        - Med
+        - High
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: b43547f22b8e4514c846e46ddb7ce455, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: f7a7bea3e16287e498a5758705e3b407, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 6f21b9cb2f389ec47b8b476bf2263449, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5968d8548ad3af3459bbd898da298423, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: dcf77f44c9e585d4da0bcac19ef1aa90, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5adbaf1c37b4ddb439ae4b935e5ea351, type: 3}
+      - _keys:
+        - Low
+        - Med
+        - High
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: b43547f22b8e4514c846e46ddb7ce455, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: f7a7bea3e16287e498a5758705e3b407, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 6f21b9cb2f389ec47b8b476bf2263449, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5968d8548ad3af3459bbd898da298423, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: dcf77f44c9e585d4da0bcac19ef1aa90, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5adbaf1c37b4ddb439ae4b935e5ea351, type: 3}
+      - _keys:
+        - Low
+        - Med
+        - High
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: b43547f22b8e4514c846e46ddb7ce455, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: f7a7bea3e16287e498a5758705e3b407, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 6f21b9cb2f389ec47b8b476bf2263449, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5968d8548ad3af3459bbd898da298423, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: dcf77f44c9e585d4da0bcac19ef1aa90, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5adbaf1c37b4ddb439ae4b935e5ea351, type: 3}
+      - _keys:
+        - Low
+        - Med
+        - High
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: b43547f22b8e4514c846e46ddb7ce455, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: f7a7bea3e16287e498a5758705e3b407, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 6f21b9cb2f389ec47b8b476bf2263449, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5968d8548ad3af3459bbd898da298423, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: dcf77f44c9e585d4da0bcac19ef1aa90, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5adbaf1c37b4ddb439ae4b935e5ea351, type: 3}
+      - _keys:
+        - Low
+        - Med
+        - High
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: b43547f22b8e4514c846e46ddb7ce455, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: f7a7bea3e16287e498a5758705e3b407, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 6f21b9cb2f389ec47b8b476bf2263449, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5968d8548ad3af3459bbd898da298423, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: dcf77f44c9e585d4da0bcac19ef1aa90, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5adbaf1c37b4ddb439ae4b935e5ea351, type: 3}
+      - _keys:
+        - Low
+        - Med
+        - High
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: b43547f22b8e4514c846e46ddb7ce455, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: f7a7bea3e16287e498a5758705e3b407, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 6f21b9cb2f389ec47b8b476bf2263449, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5968d8548ad3af3459bbd898da298423, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: dcf77f44c9e585d4da0bcac19ef1aa90, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5adbaf1c37b4ddb439ae4b935e5ea351, type: 3}
+      - _keys:
+        - Low
+        - Med
+        - High
+        _values:
+        - _indoorClip: {fileID: 8300000, guid: b43547f22b8e4514c846e46ddb7ce455, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: f7a7bea3e16287e498a5758705e3b407, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: 6f21b9cb2f389ec47b8b476bf2263449, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5968d8548ad3af3459bbd898da298423, type: 3}
+        - _indoorClip: {fileID: 8300000, guid: dcf77f44c9e585d4da0bcac19ef1aa90, type: 3}
+          _outdoorClip: {fileID: 8300000, guid: 5adbaf1c37b4ddb439ae4b935e5ea351, type: 3}

@@ -1,0 +1,33 @@
+--- a/TarkovGameModels.cs
++++ b/TarkovGameModels.cs
+@@ -48,6 +48,8 @@
+         public int Queue;
+         public string MainKey;
+         public GameTextureData Main;
++        public GameTextureData Normal27, Spec27;
++        public string NormalKey27, SpecKey27, SpecChannel27;
+         public float[] MainScale, MainOffset;
+         public float[] Color;
+         public float Cutoff = -1f;
+@@ -409,6 +411,21 @@
+                 data.MainScale = env.Floats("m_Scale");
+                 data.MainOffset = env.Floats("m_Offset");
+                 break;
++            }
++            // Preview only. Keep the two auxiliary surfaces local, sharing the reader cache.
++            foreach (var pair27 in props.Map("m_TexEnvs"))
++            {
++                if (!(pair27.Key is string ch) || !(pair27.Value is GameValue slot)) continue;
++                bool normal = ch=="_BumpMap" || ch=="_NormalMap" || ch=="_Bump" || ch=="_Normal" || ch=="_BumpMap0";
++                bool spec = ch=="_SpecGlossMap" || ch=="_SpecMap" || ch=="_SpecularMap" || ch=="_GlossMap" || ch=="_MetallicGlossMap" || ch=="_Specular" || ch=="_SMap";
++                if (!(normal && data.Normal27==null || spec && data.Spec27==null) || slot.Ref("m_Texture").IsNull) continue;
++                string auxKey=Key(files,file,slot.Ref("m_Texture"));
++                if (auxKey==null) continue;
++                if (!textures.TryGetValue(auxKey, out var aux))
++                    textures[auxKey]=aux=Texture(files,file,slot.Ref("m_Texture"),Math.Min(1024,textureSize),out _);
++                if (aux==null) continue;
++                if (normal) {data.Normal27=aux; data.NormalKey27=auxKey;}
++                else {data.Spec27=aux; data.SpecKey27=auxKey; data.SpecChannel27=ch;}
+             }
+             foreach (var pair in props.Map("m_Colors"))
+                 if (pair.Key as string == "_Color" && pair.Value is float[] c)

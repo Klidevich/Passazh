@@ -1,0 +1,11 @@
+/.build/
+/dist/
+/Runtime/bin/
+/Runtime/obj/
+.vs/
+.vscode/
+.idea/
+__pycache__/
+*.user
+*.log
+*.tmp

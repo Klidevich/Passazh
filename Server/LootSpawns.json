@@ -1,0 +1,1220 @@
+[
+  {
+    "Id": "Passage 1:03-01 [-16.99,0.82,17.55]",
+    "Position": {
+      "x": -16.986,
+      "y": 0.825,
+      "z": 17.555
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.6,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5673de654bdc2d180f8b456d",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5bc9c29cd4351e003562b8a3",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "575146b724597720a27126d5",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:03-03 [-21.71,0.82,17.55]",
+    "Position": {
+      "x": -21.714,
+      "y": 0.825,
+      "z": 17.555
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.5,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5448fee04bdc2dbc018b4567",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "575146b724597720a27126d5",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:10-07 [-19.39,0.82,-0.60]",
+    "Position": {
+      "x": -19.386,
+      "y": 0.825,
+      "z": -0.601
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.7,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "575146b724597720a27126d5",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5673de654bdc2d180f8b456d",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "59e3577886f774176a362503",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:14-01 [14.45,0.82,17.52]",
+    "Position": {
+      "x": 14.445,
+      "y": 0.825,
+      "z": 17.525
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.45,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "544fb25a4bdc2dfb738b4567",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "544fb37f4bdc2dee738b4567",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "5755356824597772cb798962",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:14-05 [14.45,0.82,15.47]",
+    "Position": {
+      "x": 14.445,
+      "y": 0.825,
+      "z": 15.475
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.7,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5c06779c86f77426e00dd782",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5734795124597738002c6176",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "59e36c6f86f774176c10a2a7",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:18-03 [40.45,0.82,15.57]",
+    "Position": {
+      "x": 40.445,
+      "y": 0.825,
+      "z": 15.575
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.5,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "57347c77245977448d35f6e2",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347c5b245977448d35f6e1",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "590c31c586f774245e3141b2",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:22-02 [18.19,0.82,9.76]",
+    "Position": {
+      "x": 18.188,
+      "y": 0.825,
+      "z": 9.755
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.5,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "57347c1124597737fb1379e3",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5734795124597738002c6176",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347b8b24597737dd42e192",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:25-02 [46.76,0.82,7.28]",
+    "Position": {
+      "x": 46.755,
+      "y": 0.825,
+      "z": 7.275
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.65,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "57347c1124597737fb1379e3",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5734795124597738002c6176",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347b8b24597737dd42e192",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:28-04 [18.26,0.82,-7.67]",
+    "Position": {
+      "x": 18.259,
+      "y": 0.825,
+      "z": -7.667
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.48,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5448fee04bdc2dbc018b4567",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "575146b724597720a27126d5",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:33-08 [-19.70,0.84,-28.86]",
+    "Position": {
+      "x": -19.7,
+      "y": 0.845,
+      "z": -28.86
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.55,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5673de654bdc2d180f8b456d",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5bc9c29cd4351e003562b8a3",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "575146b724597720a27126d5",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:34-01 [-30.02,0.82,-27.73]",
+    "Position": {
+      "x": -30.017,
+      "y": 0.825,
+      "z": -27.726
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.55,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "57347c77245977448d35f6e2",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347c5b245977448d35f6e1",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "590c31c586f774245e3141b2",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:35-02 [-41.46,0.82,-21.61]",
+    "Position": {
+      "x": -41.456,
+      "y": 0.825,
+      "z": -21.612
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.48,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "57347c1124597737fb1379e3",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5734795124597738002c6176",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347b8b24597737dd42e192",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:36-07 [-47.37,0.82,-14.97]",
+    "Position": {
+      "x": -47.367,
+      "y": 0.825,
+      "z": -14.967
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.45,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5448fee04bdc2dbc018b4567",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "575146b724597720a27126d5",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 1:37-03 [-49.92,0.82,-15.01]",
+    "Position": {
+      "x": -49.921,
+      "y": 0.825,
+      "z": -15.014
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.6,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5673de654bdc2d180f8b456d",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5bc9c29cd4351e003562b8a3",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "575146b724597720a27126d5",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 2:05-01 [-17.39,5.03,36.55]",
+    "Position": {
+      "x": -17.386,
+      "y": 5.025,
+      "z": 36.555
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.58,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "544fb25a4bdc2dfb738b4567",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "544fb37f4bdc2dee738b4567",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "5755356824597772cb798962",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 2:06-01 [-19.80,5.03,25.45]",
+    "Position": {
+      "x": -19.8,
+      "y": 5.025,
+      "z": 25.445
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.6,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5448fee04bdc2dbc018b4567",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "575146b724597720a27126d5",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 2:13-03 [13.36,5.03,16.02]",
+    "Position": {
+      "x": 13.355,
+      "y": 5.025,
+      "z": 16.025
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.55,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "57347c1124597737fb1379e3",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5734795124597738002c6176",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347b8b24597737dd42e192",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 2:23-02 [26.55,5.03,9.28]",
+    "Position": {
+      "x": 26.555,
+      "y": 5.025,
+      "z": 9.275
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.55,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5c06779c86f77426e00dd782",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5734795124597738002c6176",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "59e36c6f86f774176c10a2a7",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 2:20-02 [7.58,5.03,5.45]",
+    "Position": {
+      "x": 7.576,
+      "y": 5.025,
+      "z": 5.445
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.7,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "544fb25a4bdc2dfb738b4567",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "544fb37f4bdc2dee738b4567",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "5755356824597772cb798962",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 2:22-02 [17.59,5.03,7.92]",
+    "Position": {
+      "x": 17.595,
+      "y": 5.025,
+      "z": 7.925
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.55,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "57347c1124597737fb1379e3",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5734795124597738002c6176",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347b8b24597737dd42e192",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 2:31-04 [10.87,5.03,-27.07]",
+    "Position": {
+      "x": 10.867,
+      "y": 5.025,
+      "z": -27.07
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.62,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5c06779c86f77426e00dd782",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5734795124597738002c6176",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "59e36c6f86f774176c10a2a7",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 2:33-10 [-5.44,5.02,-31.52]",
+    "Position": {
+      "x": -5.44,
+      "y": 5.015,
+      "z": -31.52
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.6,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "575146b724597720a27126d5",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5673de654bdc2d180f8b456d",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "59e3577886f774176a362503",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 2:34-01 [-22.30,5.03,-34.06]",
+    "Position": {
+      "x": -22.302,
+      "y": 5.025,
+      "z": -34.063
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.72,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5673de654bdc2d180f8b456d",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5bc9c29cd4351e003562b8a3",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "575146b724597720a27126d5",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage 2:35-02 [-21.94,5.03,-26.84]",
+    "Position": {
+      "x": -21.943,
+      "y": 5.025,
+      "z": -26.845
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.72,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "544fb25a4bdc2dfb738b4567",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "544fb37f4bdc2dee738b4567",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "5755356824597772cb798962",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage a:02-02 [-49.90,0.82,65.76]",
+    "Position": {
+      "x": -49.9,
+      "y": 0.825,
+      "z": 65.755
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.65,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "590a3c0a86f774385a33c450",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347c5b245977448d35f6e1",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "5c06779c86f77426e00dd782",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage a:03-01 [-41.24,0.82,59.29]",
+    "Position": {
+      "x": -41.245,
+      "y": 0.825,
+      "z": 59.288
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.7,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "57347c77245977448d35f6e2",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347c5b245977448d35f6e1",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "590c31c586f774245e3141b2",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage a:05-02 [14.55,0.82,63.19]",
+    "Position": {
+      "x": 14.555,
+      "y": 0.825,
+      "z": 63.192
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.65,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5c13cd2486f774072c757944",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "59e35abd86f7741778269d82",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage a:13-02 [45.45,0.82,55.38]",
+    "Position": {
+      "x": 45.445,
+      "y": 0.825,
+      "z": 55.375
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.72,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "590a3c0a86f774385a33c450",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347c5b245977448d35f6e1",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "5c06779c86f77426e00dd782",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage a:15-01 [-67.60,0.82,52.55]",
+    "Position": {
+      "x": -67.6,
+      "y": 0.825,
+      "z": 52.555
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.5,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5448fee04bdc2dbc018b4567",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "575146b724597720a27126d5",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage a:17-05 [-15.55,0.82,62.48]",
+    "Position": {
+      "x": -15.555,
+      "y": 0.825,
+      "z": 62.478
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.5,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "57347c1124597737fb1379e3",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5734795124597738002c6176",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347b8b24597737dd42e192",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage a:19-01 [43.24,0.82,35.04]",
+    "Position": {
+      "x": 43.245,
+      "y": 0.825,
+      "z": 35.042
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.55,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5c06779c86f77426e00dd782",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5734795124597738002c6176",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "59e36c6f86f774176c10a2a7",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage b:13-04 [9.28,-1.78,13.24]",
+    "Position": {
+      "x": 9.275,
+      "y": -1.775,
+      "z": 13.245
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.72,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5673de654bdc2d180f8b456d",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "5bc9c29cd4351e003562b8a3",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "575146b724597720a27126d5",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage b:16-03 [29.35,-1.78,13.24]",
+    "Position": {
+      "x": 29.35,
+      "y": -1.775,
+      "z": 13.245
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.72,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "57347c77245977448d35f6e2",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347c5b245977448d35f6e1",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "590c31c586f774245e3141b2",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage b:17-03 [37.48,-1.95,13.48]",
+    "Position": {
+      "x": 37.485,
+      "y": -1.945,
+      "z": 13.48
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.75,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "544fb25a4bdc2dfb738b4567",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "544fb37f4bdc2dee738b4567",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "5755356824597772cb798962",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage s:13-cart [-40.85,0.07,-59.89]",
+    "Position": {
+      "x": -40.85,
+      "y": 0.075,
+      "z": -59.89
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 1,
+    "AlwaysSpawn": true,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "5448fee04bdc2dbc018b4567",
+        "Weight": 3,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage s:29-bags [-50.65,0.07,-58.84]",
+    "Position": {
+      "x": -50.65,
+      "y": 0.075,
+      "z": -58.84
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.52,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "544fb25a4bdc2dfb738b4567",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "544fb37f4bdc2dee738b4567",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "5755356824597772cb798962",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  },
+  {
+    "Id": "Passage s:17-car [66.47,0.07,-47.55]",
+    "Position": {
+      "x": 66.47,
+      "y": 0.075,
+      "z": -47.55
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Probability": 0.55,
+    "AlwaysSpawn": false,
+    "UseGravity": true,
+    "RandomRotation": true,
+    "Items": [
+      {
+        "Template": "590a3c0a86f774385a33c450",
+        "Weight": 3,
+        "StackCount": 1
+      },
+      {
+        "Template": "57347c5b245977448d35f6e1",
+        "Weight": 2,
+        "StackCount": 1
+      },
+      {
+        "Template": "5c06779c86f77426e00dd782",
+        "Weight": 2,
+        "StackCount": 1
+      }
+    ]
+  }
+]
