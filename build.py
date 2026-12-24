@@ -8,7 +8,7 @@ PRJ = TEMP / "Unity"
 DIST = ROOT / "dist"
 SDK_COMMIT = "033b527ba28908ae962da89d72622154215090f1"
 UNITY = "2022.3.43f1"
-VERSION = "0.5.0"
+VERSION = "0.5.1"
 PREFIX = "Passazh-" + VERSION + "-alpha"
 SDK_FILES = ("Audio", "Files", "Index", "Models", "Scripts", "TypeTrees")
 PLUGIN_FILES = ("anchors63.tsv", "placement.json", "requests.txt", "scene-links.tsv",
@@ -79,7 +79,7 @@ def unity_build(editor):
     run(editor, "-batchmode", "-nographics", "-quit", "-projectPath", PRJ, "-buildTarget",
         "Win64", "-executeMethod", "PassazhBuild.Build", "-logFile", log)
     data = log.read_text(encoding="utf-8-sig", errors="replace")
-    require("PASSAZH 0.5.0 BUILT" in data and "Shader error in" not in data and "error CS" not in data,
+    require("PASSAZH 0.5.1 BUILT" in data and "Shader error in" not in data and "error CS" not in data,
             "Incomplete Unity build. Inspect " + str(log))
     print(next(s for s in data.splitlines() if s.startswith("PASSAZH CHECK")))
 
