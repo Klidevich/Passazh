@@ -1,4 +1,4 @@
-# Самостоятельная сборка «Пассажа» 0.5.1 Alpha
+# Самостоятельная сборка «Пассажа» 0.5.2 Alpha
 
 Сборка рассчитана на Windows x64. Результат — ZIP карты для установки поверх SPT с CustomMapLoader. Сцену, плагин и конфигурацию можно собрать без истории рабочих прототипов.
 
@@ -14,7 +14,7 @@
 Откройте PowerShell в коротком пути с правом записи. В примере обе папки репозиториев лежат рядом. Замените значение `$game` на путь к своему SPT.
 
 ```powershell
-git -c core.autocrlf=false clone --depth 1 --branch v0.5.1-alpha https://github.com/Klidevich/Passazh.git
+git -c core.autocrlf=false clone --depth 1 --branch v0.5.2-alpha https://github.com/Klidevich/Passazh.git
 git -c core.autocrlf=false clone --depth 1 --branch 1.9.3 https://github.com/ReplayDEVYT/TushonkaMappingSDK.git
 Set-Location -LiteralPath .\Passazh
 $game = 'D:\Games\SPT'
@@ -27,7 +27,7 @@ python -B -X utf8 .\build.py --sdk ..\TushonkaMappingSDK --game $game
 
 | Файл | Назначение |
 |---|---|
-| `Passazh-0.5.1-alpha.zip` | Карта, две корневые папки, 15 файлов |
+| `Passazh-0.5.2-alpha.zip` | Карта, две корневые папки, 15 файлов |
 | `SHA256SUMS.txt` | SHA-256 именно этого архива |
 | `files.json` | Пути и SHA-256 каждого файла внутри |
 

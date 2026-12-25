@@ -1,12 +1,12 @@
-# Passazh · 0.5.1 Alpha
+# Passazh · 0.5.2 Alpha
 
-**English** · [Русский](#пассаж--051-alpha)
+**English** · [Русский](#пассаж--052-alpha)
 
 Passazh is a custom single-player map for SPT based on a real Soviet-era building that once housed an industrial kitchen. The map ID in files and logs is `passazh`.
 
 **Required dependency — [Tushonka Mapping SDK 1.9.3](https://github.com/ReplayDEVYT/TushonkaMappingSDK/tree/1.9.3).** To play, install CustomMapLoader from the SDK release. To build the map yourself, you’ll need the SDK’s Unity project. The map and loader are distributed separately.
 
-[Download the alpha](https://github.com/Klidevich/Passazh/releases/tag/v0.5.1-alpha) · [Report a bug](https://github.com/Klidevich/Passazh/issues/new) · [Build from source](BUILD.md)
+[Download the alpha](https://github.com/Klidevich/Passazh/releases/tag/v0.5.2-alpha) · [Report a bug](https://github.com/Klidevich/Passazh/issues/new) · [Build from source](BUILD.md)
 
 ## Before you start
 
@@ -14,7 +14,7 @@ Passazh is a custom single-player map for SPT based on a real Soviet-era buildin
 |---|---|
 | Platform | Windows x64 and a separate local installation of SPT **4.1.6** |
 | Loader | CustomMapLoader from the Tushonka Mapping SDK release |
-| Map | `Passazh-0.5.1-alpha.zip` from Releases |
+| Map | `Passazh-0.5.2-alpha.zip` from Releases |
 | Profile | A separate test PMC. Back up your profile before installing the map. |
 
 Launch SPT as usual. This alpha doesn’t cover Fika or other versions of SPT.
@@ -23,7 +23,7 @@ Launch SPT as usual. This alpha doesn’t cover Fika or other versions of SPT.
 
 1. Open your SPT root folder. It contains `EscapeFromTarkov.exe`, `BepInEx` and `SPT_Runtime`.
 2. Download [CustomMapLoader.zip](https://github.com/ReplayDEVYT/TushonkaMappingSDK/releases/download/1.9.3/CustomMapLoader.zip). Follow the [SDK instructions](https://github.com/ReplayDEVYT/TushonkaMappingSDK/tree/1.9.3) to install both the client and server components. If you already have the required version, check that both components are installed.
-3. On the [release page](https://github.com/Klidevich/Passazh/releases/tag/v0.5.1-alpha), select **Passazh-0.5.1-alpha.zip** and `SHA256SUMS.txt`. The GitHub archives labelled `Source code` are for developers.
+3. On the [release page](https://github.com/Klidevich/Passazh/releases/tag/v0.5.2-alpha), select **Passazh-0.5.2-alpha.zip** and `SHA256SUMS.txt`. The GitHub archives labelled `Source code` are for developers.
 4. Download the map ZIP and extract it directly into your SPT root folder.
 
 ## First raid
@@ -81,15 +81,15 @@ The [build guide](BUILD.md) covers scene setup and packaging. This project uses 
 
 ---
 
-# Пассаж · 0.5.1 Alpha
+# Пассаж · 0.5.2 Alpha
 
-[English](#passazh--051-alpha) · **Русский**
+[English](#passazh--052-alpha) · **Русский**
 
 Пользовательская локация для одиночной игры в SPT. За основу взято реальное советское здание — бывшая фабрика-кухня. Идентификатор карты в файлах и журналах — `passazh`.
 
 **Обязательная зависимость — [Tushonka Mapping SDK 1.9.3](https://github.com/ReplayDEVYT/TushonkaMappingSDK/tree/1.9.3).** Для игры установите CustomMapLoader из релиза SDK. Для самостоятельной сборки нужен Unity-проект SDK. Карта распространяется отдельно от загрузчика.
 
-[Скачать альфу](https://github.com/Klidevich/Passazh/releases/tag/v0.5.1-alpha) · [Сообщить об ошибке](https://github.com/Klidevich/Passazh/issues/new) · [Собрать из исходников](BUILD.md)
+[Скачать альфу](https://github.com/Klidevich/Passazh/releases/tag/v0.5.2-alpha) · [Сообщить об ошибке](https://github.com/Klidevich/Passazh/issues/new) · [Собрать из исходников](BUILD.md)
 
 ## Перед первым запуском
 
@@ -97,7 +97,7 @@ The [build guide](BUILD.md) covers scene setup and packaging. This project uses 
 |---|---|
 | Платформа | Windows x64, отдельная локальная установка SPT **4.1.6** |
 | Загрузчик | CustomMapLoader из релиза Tushonka Mapping SDK |
-| Карта | `Passazh-0.5.1-alpha.zip` из раздела Releases |
+| Карта | `Passazh-0.5.2-alpha.zip` из раздела Releases |
 | Профиль | Отдельный тестовый ЧВК. Сохраните резервную копию профиля до установки |
 
 Используйте обычный запуск SPT. Fika и другие версии SPT в альфу не входят.
@@ -106,7 +106,7 @@ The [build guide](BUILD.md) covers scene setup and packaging. This project uses 
 
 1. Откройте корневой каталог SPT, в котором находятся `EscapeFromTarkov.exe`, `BepInEx` и `SPT_Runtime`.
 2. Скачайте [CustomMapLoader.zip](https://github.com/ReplayDEVYT/TushonkaMappingSDK/releases/download/1.9.3/CustomMapLoader.zip). Установите клиентскую и серверную части загрузчика согласно [инструкции SDK](https://github.com/ReplayDEVYT/TushonkaMappingSDK/tree/1.9.3). Если нужная версия уже установлена, убедитесь, что установлены обе части загрузчика.
-3. На странице [релиза](https://github.com/Klidevich/Passazh/releases/tag/v0.5.1-alpha) выберите **Passazh-0.5.1-alpha.zip** и `SHA256SUMS.txt`. Архивы GitHub с названием `Source code` предназначены для разработчиков.
+3. На странице [релиза](https://github.com/Klidevich/Passazh/releases/tag/v0.5.2-alpha) выберите **Passazh-0.5.2-alpha.zip** и `SHA256SUMS.txt`. Архивы GitHub с названием `Source code` предназначены для разработчиков.
 4. Скачайте ZIP карты и распакуйте его прямо в корневой каталог SPT.
 
 ## Первый рейд

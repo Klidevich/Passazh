@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework><LangVersion>latest</LangVersion>
-    <AssemblyName>Passage.Runtime</AssemblyName><Version>0.5.1</Version>
+    <AssemblyName>Passage.Runtime</AssemblyName><Version>0.5.2</Version>
     <DebugType>none</DebugType>
     <Deterministic>true</Deterministic>
     <Managed>$(GameRoot)\EscapeFromTarkov_Data\Managed</Managed>
