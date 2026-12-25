@@ -18,6 +18,7 @@ public static class PassazhBuild
             throw new InvalidOperationException("Run the build script with Unity 2022.3.43f1.");
         // Opening a scene unloads unreferenced ScriptableObjects, including the map definition.
         var scene = EditorSceneManager.OpenScene(ScenePath);
+        PassazhContacts.Apply(scene);
         var def = AssetDatabase.LoadAssetAtPath<TarkovMapDefinition>(Folder + "passazh.asset");
         if (!def || def.MapId != "passazh" || def.Scenes.Count != 1 ||
             AssetDatabase.GetAssetPath(def.Scenes[0]) != ScenePath)

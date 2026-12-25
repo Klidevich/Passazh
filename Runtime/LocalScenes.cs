@@ -400,8 +400,8 @@ internal static partial class LocalLibrary {
    var forward=up*axis;
    var yaw=Mathf.Rad2Deg*Mathf.Atan2(forward.z,forward.x);
    local.transform.localRotation=Quaternion.AngleAxis(yaw,Vector3.up)*up;
-   var bound=Extent();
-   if(tag!="birch"&&tag!="conifer"){
+   Bounds VertexBounds(){
+    Bounds bound=default;
     bool first=true;
     foreach(var mf in filters){
      var mat=mf.transform.localToWorldMatrix;
@@ -410,10 +410,35 @@ internal static partial class LocalLibrary {
       if(first){first=false;bound=new Bounds(a,Vector3.zero);}else bound.Encapsulate(a);
      }
     }
+    return bound;
    }
+   var bound=tag=="birch"||tag=="conifer"?Extent():VertexBounds();
    var size=bound.size;
    if(Mathf.Min(size.x,size.y,size.z)<.001f||float.IsNaN(size.x+size.y+size.z)||float.IsInfinity(size.x+size.y+size.z))throw new IOException("invalid dimensions");
    Vector3 scale=new Vector3(sz.x/size.x,sz.y/size.y,sz.z/size.z);
+   // These source poses were leaning against scenery. Rest the shoe on
+   // its sole and turn the fabric onto its broad side before fitting to
+   // the original floor anchor. Leave draped towels on furniture alone.
+   float roll=0;
+   switch(row[2]){
+    case "Bag_cement_01":roll=31;sz.y=sz.x*.25f;break;
+    case "shoe_sport_Single1":roll=52;sz=new Vector3(.283f,.134f,.127f);break;
+    case "Towel_02":
+     if(new[]{-2.6f,0f,.45f,4.2f,8.9f}.Any(y=>Mathf.Abs(centre.y-y)<.015f)){
+      roll=-15;sz.y=sz.x*.21f;
+     }
+     break;
+   }
+   if(roll!=0){
+    var rest=Node("floor pose",obj.transform);
+    local.transform.SetParent(rest.transform,false);
+    local.transform.localScale=scale;
+    rest.transform.localRotation=Quaternion.AngleAxis(roll,Vector3.forward);
+    local=rest;
+    bound=VertexBounds();
+    size=bound.size;
+    scale=new Vector3(sz.x/size.x,sz.y/size.y,sz.z/size.z);
+   }
    var centreLocal=new Vector3(bound.center.x,bound.min.y,bound.center.z);
    if(tag=="birch"||tag=="conifer"){
     centreLocal=new Vector3(0,.098f/scale.y,0);

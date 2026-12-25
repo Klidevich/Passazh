@@ -62,6 +62,7 @@ def prepare(sdk):
         shutil.copy2(src / "Assets" / name, PRJ / "Assets" / name)
     shutil.copytree(ROOT / "Assets", PRJ / "Assets", dirs_exist_ok=True)
     shutil.copy2(ROOT / "tools/PassazhBuild.cs", PRJ / "Assets/Editor")
+    shutil.copy2(ROOT / "tools/PassazhContacts.cs", PRJ / "Assets/Editor")
     materialize()
     readers = TEMP / "readers"
     readers.mkdir()
